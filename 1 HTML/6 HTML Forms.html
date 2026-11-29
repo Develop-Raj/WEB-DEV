@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Html Forms</title>
+</head>
+<body>
+    <h1>Part C: HTML Forms</h1>
+    <form>
+
+        <label for="username">Username:</label>
+
+        <input type="text" id="username">
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <hr>
+    <form action="">
+        <input type="text" placeholder="Enter your name" required> <br>
+        <input type="password" placeholder="Enter password" required><br>
+        <input type="email" placeholder="Enter email" required><br>
+        <input type="number" min="1" max="100"><br>
+        <input type="date"><br>
+        <input type="file"><br>
+        <p>Select your gender:</p>
+            <label>
+                <input type="radio" name="gender" value="male">
+                Male
+            </label>
+
+            <label>
+                <input type="radio" name="gender" value="female">
+                Female
+            </label>
+
+            <label>
+                <input type="radio" name="gender" value="other">
+                Other
+            </label>
+        <br>
+        <p>Select your skills:</p>
+
+        <label>
+            <input type="checkbox" name="skills" value="html">
+            HTML
+        </label>
+
+        <label>
+            <input type="checkbox" name="skills" value="css">
+            CSS
+        </label>
+
+        <label>
+            <input type="checkbox" name="skills" value="javascript">
+            JavaScript
+        </label>
+        <br>
+        <label for="country">Select Country:</label>
+
+        <select id="country" name="country">
+
+            <option value="">Choose a country</option>
+
+            <option value="nepal">Nepal</option>
+            <option value="india">India</option>
+            <option value="usa">USA</option>
+
+        </select>
+        <br>
+        <label for="message">Your Message:</label>
+        <br>
+        <textarea
+            id="message"
+            name="message"
+            rows="5"
+            cols="30"
+            placeholder="Write your message..."
+        ></textarea>
+        <button type="submit">Submit</button>
+
+        <button type="reset">Reset</button>
+
+        <button type="button">Click Me</button>
+    </form>
+
+    <h2>Fieldset and Legends</h2>
+    <form>
+
+        <fieldset>
+
+            <legend>Personal Information</legend>
+
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name">
+
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+
+        </fieldset>
+
+    </form>
+</body>
+</html>
